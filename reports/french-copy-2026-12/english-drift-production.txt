@@ -1,0 +1,93 @@
+## 01-homepage /: 43/45 English lines found live
+  - 270 West Homepage English Page Copy
+  - Prefer another way to connect? Call us or email us .
+## 02-about /about/: 62/66 English lines found live
+  - 270 West About English Page Copy
+  - Want us at your event? Get in touch .
+  - Conversations with our team are always free. If you choose to work with us on a claim, our fee is 10% on a successful claim. The fee reflects the full support w
+  - Prefer another way to connect? Call us or email us .
+## 03-accessibility /accessibility/: 7/10 English lines found live
+  - 270 West Accessibility English Page Copy
+  - If you encounter an accessibility barrier or need information in an alternative format, please email info@270westconsulting.ca . We aim to respond within two bu
+  - This page is a working draft. Final language should be reviewed by counsel before publishing.
+## 04-book-a-consult /book-a-consult/: 15/20 English lines found live
+  - 270 West Book a consult English Page Copy
+  - Select… Alberta British Columbia Manitoba New Brunswick Newfoundland and Labrador Northwest Territories Nova Scotia Nunavut Ontario Prince Edward Island Quebec 
+  - Select… 18-35 36-50 51-65 65+
+  - Phone Call Text/SMS Email
+  - Need urgent support? 270 West is not an emergency or crisis service. If you need immediate assistance, call 911. For free, confidential mental health support, t
+## 06-faq /faq/: 107/111 English lines found live
+  - 270 West Frequently asked questions English Page Copy
+  - Conversations with our team are always free. If you choose to work with us on a claim, our fee is 10% on a successful claim. The fee reflects the full support w
+  - No. The 10% success fee applies to the claim support described above. Some other guidance and resources are available at no charge, and we explain what is inclu
+  - Yes. The Status Checker and conversations with our team are free. If you later choose to work with us on a claim, we explain the 10% success fee, what it covers
+## 07-how-it-works /how-it-works/: 56/59 English lines found live
+  - 270 West How it works English Page Copy
+  - Conversations with our team are always free and never commit you to using our services. If you choose to work with us, our fee is 10% on a successful claim. Tha
+  - Prefer another way to connect? Call us or email us .
+## 08-privacy /privacy/: 11/12 English lines found live
+  - 270 West Privacy English Page Copy
+## 09-resources /resources/: 17/18 English lines found live
+  - 270 West Resources English Page Copy
+## 10-veteran-stories /stories/: 14/15 English lines found live
+  - 270 West Veteran stories English Page Copy
+## 11-services /services/: 24/39 English lines found live
+  - 270 West Services English Page Copy
+  - · Claim and form preparation with you
+  - · Document checklist tailored to your situation
+  - · Review it with you before it is filed
+  - · Medical assessment and supporting evidence coordination
+  - · Relevant precedent research and review preparation
+  - · Existing assessment review
+  - · Medical information review
+  - · Reassessment information prepared with you
+  - · Decision letter walkthroughs
+  - · Family & caregiver guidance
+  - · Related benefits, treatment supports and community resources
+  - Conversations with our team are always free. If you choose to work with us on a claim, our fee is 10% on a successful claim. The fee reflects the full support w
+  - No. The 10% success fee applies to the claim support described above. Some other guidance and resources are available at no charge, and we explain what is inclu
+  - Prefer another way to connect? Call us or email us .
+## 12-reviews-appeals /services/appeals/: 38/46 English lines found live
+  - 270 West Reviews and appeals English Page Copy
+  - “My claim was denied because VAC did not establish a connection to my service.”
+  - We review the reasons given in your decision and examine the service history and medical information relevant to the claimed condition. Where gaps are identifie
+  - “I have already requested a Departmental Review, but I still disagree with the decision.”
+  - If a Departmental Review does not resolve your concerns, the Veterans Review and Appeal Board may be another option. We help you understand the next stage, iden
+  - “I am working with BPA on my appeal, but the paperwork is overwhelming.”
+  - Preparing an appeal can involve extensive documentation, medical records and supporting information. We help you complete and organize the documents requested f
+  - Prefer another way to connect? Call us or email us .
+## 13-claims /services/claims/: 57/60 English lines found live
+  - 270 West Claims English Page Copy
+  - “I have more than one condition and I am not sure how to include them in my claim.”
+  - Each condition needs its own supporting information and explanation of how it may relate to your service. We help you organize the medical evidence and relevant
+## 14-reassessment /services/reassessment/: 52/60 English lines found live
+  - 270 West Reassessment English Page Copy
+  - “VAC accepted my condition, but it was assessed at 0%.”
+  - A condition can be recognized by VAC even when the assessment is 0%. If that condition has worsened, a reassessment may be appropriate. We review the previous d
+  - “My condition is affecting my daily life more than it did before.”
+  - Changes in mobility, sleep, work or everyday activities may help show how an accepted condition has progressed. We help you describe those changes clearly and c
+  - “My last assessment was years ago, and I am unsure how to show what has changed.”
+  - When considerable time has passed, it can be difficult to compare your condition then with how it affects you today. We help review the earlier assessment, iden
+  - Prefer another way to connect? Call us or email us .
+## 15-ongoing-support /services/support/: 58/60 English lines found live
+  - 270 West Ongoing support English Page Copy
+  - Prefer another way to connect? Call us or email us .
+## 16-terms /terms/: 25/29 English lines found live
+  - 270 West Terms English Page Copy
+  - 270 West Consulting provides hands-on benefits navigation for Canadian veterans. Our benefits navigators help prepare and submit disability benefits claims and 
+  - Benefits navigation and filing is the service for which we charge a fee. Our fee is 10%, and we are paid only if your claim is successful. Before you decide to 
+  - If you have a question about this page or the terms of a service we have discussed with you, contact info@270westconsulting.ca . We will explain the relevant te
+## 17-vac-status-checker /vac-status-checker/: 22/24 English lines found live
+  - 270 West VAC status checker English Page Copy
+  - Need urgent support? 270 West is not an emergency or crisis service. If you need immediate assistance, call 911. For free, confidential mental health support, t
+## 18-share-your-story /share-your-story/: 12/15 English lines found live
+  - 270 West Share your story English Page Copy
+  - I worked with 270 West A family member worked with 270 West Other
+  - Phone Call Text/SMS Email
+## 19-understanding-your-options /vac-benefits-support-options/: 65/65 English lines found live
+## 20-why-270-west /why-270-west/: 37/41 English lines found live
+  - “They were asking the right questions… they knew what they were doing because they had already done it.”
+  - “Because of her experience and her depth of knowledge… we were speaking the same language.”
+  - “There is a direction, there is also a knowledge… they can help you figure out what your next steps are.”
+  - Tell us what you are trying to resolve. We will start with questions, explain what we see and where we may be able to help, and talk through the next step with 
+## 21-careers /about/careers/: 33/33 English lines found live
