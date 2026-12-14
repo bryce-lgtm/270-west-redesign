@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Book a Free Call | 270 West Consulting</title>
+<meta name="description" content="Choose a time for a free call with a 270 West team member."/>
+<!-- Private kiosk page for the Maverick events team's iPads: unlisted, kept out of search. -->
+<meta name="robots" content="noindex, nofollow"/>
+<link rel="icon" href="img/brand/favicon.svg" type="image/svg+xml"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital@0;1&family=Inter+Tight:ital,wght@0,300..600;1,300..500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css?v=v30"/>
+<link rel="stylesheet" href="css/landing.css?v=v30"/>
+</head>
+<body class="lp">
+
+<!-- EVENTS KIOSK: the calendar only. No links off the page; "Start over" and a finished booking
+     both reload the page so the next person gets a clean calendar. Bookings carry the event UTM
+     values below, so Creatio can tell them apart from website bookings. -->
+<header class="lp-header lp-kiosk-header">
+  <span class="lp-logo"><img src="img/brand/270west-horizontal-light.svg" alt="270 West Consulting" width="168" height="45"/></span>
+  <div class="lp-header-actions">
+    <button type="button" class="btn-outline lp-kiosk-reset" data-kiosk-reset>Start over</button>
+  </div>
+</header>
+
+<section class="lp-section lp-kiosk">
+  <div class="section-head">
+    <h1 class="sec-h2">Book a free call with a 270 West team member</h1>
+    <p class="sec-p">Choose a time that suits you. A 270 West team member will confirm it with you, or suggest another time if needed.</p>
+  </div>
+  <div id="consult-scheduler" data-kiosk data-scheduler-url="https://calendly.com/bradley-270westconsulting/30min?hide_event_type_details=1&hide_gdpr_banner=1&utm_source=maverick-events&utm_medium=event&utm_campaign=in-person-booking" data-scheduler-height="760"></div>
+</section>
+
+<footer class="lp-footer lp-kiosk-footer">
+  <p class="lp-footer-note">270 West Consulting is independent and is not affiliated with Veterans Affairs Canada. All conversations with our team are free.</p>
+</footer>
+
+<script src="js/main.js?v=v30"></script>
+</body>
+</html>

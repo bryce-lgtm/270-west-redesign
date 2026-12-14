@@ -262,3 +262,14 @@
 /* The booking section narrows its phone padding to 16px for the calendar; keep its heading on the
    same 24px edge as every other section. */
 @media (max-width: 620px) { .lp-usecase-book .section-head { padding: 0 8px; } }
+
+/* Events kiosk (lp-event-booking.html): the calendar fills the iPad screen; nothing links away. */
+.lp-kiosk-header .lp-logo { pointer-events: none; }
+.lp-kiosk-reset { padding: 10px 18px; font-size: 13px; color: var(--bg); border-color: rgba(255,255,255,.5); background: none; cursor: pointer; }
+.lp-kiosk { padding-top: 40px; padding-bottom: 24px; }
+.lp-kiosk .section-head { margin-bottom: 24px; }
+.lp-kiosk #consult-scheduler { max-width: 1000px; margin: 0 auto; }
+.lp-kiosk .calendly-inline-widget { height: max(620px, calc(100dvh - 330px)) !important; }
+.lp-kiosk-done { display: none; max-width: 640px; margin: 0 auto 20px; text-align: center; font-size: 17px; color: var(--ink); }
+.lp-kiosk-done.is-shown { display: block; }
+.lp-kiosk-footer { padding-top: 20px; padding-bottom: 20px; }

@@ -707,7 +707,13 @@ function initScheduler(lead) {
   const note = document.querySelector('.consult-sample-note');
   if (sample) sample.remove();
   if (note) note.remove();
+  // The events kiosk takes its campaign values (rep, event…) from the link the iPad was opened with
+  // and keeps them on the device, so every reload and reset books under the same values until a
+  // link with different UTMs is opened. Without any, the defaults in data-scheduler-url apply.
+  const kiosk = host.hasAttribute('data-kiosk');
+  if (kiosk) lead = kioskUtms();
   const u = new URL(url);
+  if (kiosk && Object.keys(lead).length) [...u.searchParams.keys()].filter(k => /^utm_/.test(k)).forEach(k => u.searchParams.delete(k));
   Object.entries(lead || {}).forEach(([k, v]) => { if (v && /^utm_|^gclid$|^msclkid$/.test(k)) u.searchParams.set(k, v); });
   u.searchParams.set('hide_gdpr_banner', '1');
   if (/calendly\.com/.test(u.hostname)) {
@@ -753,6 +759,50 @@ function initScheduler(lead) {
   }
 }
 
+
+// ── Events kiosk: campaign values that survive reloads ──
+// A link carrying any utm_ value replaces the saved set (localStorage, so it outlives the browser
+// session); a load without them restores the saved set and puts it back in the address bar.
+function kioskUtms() {
+  const KEY = 'w270_kiosk_utms';
+  const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  const params = new URLSearchParams(location.search);
+  let set = {};
+  if (keys.some(k => params.get(k))) {
+    keys.forEach(k => { const v = params.get(k); if (v) set[k] = v; });
+    try { localStorage.setItem(KEY, JSON.stringify(set)); } catch (e) {}
+  } else {
+    try { set = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { set = {}; }
+    if (Object.keys(set).length) {
+      Object.entries(set).forEach(([k, v]) => params.set(k, v));
+      try { history.replaceState(null, '', location.pathname + '?' + params.toString() + location.hash); } catch (e) {}
+    }
+  }
+  return set;
+}
+
+// ── Events kiosk (iPads at in-person events): reset between people ──
+// "Start over" reloads the page; a finished booking shows a short note, then reloads, so the next
+// person never sees the previous person's details or confirmation.
+function initKiosk() {
+  const host = document.querySelector('#consult-scheduler[data-kiosk]');
+  if (!host) return;
+  const reset = () => location.replace(location.pathname + location.search);
+  document.querySelectorAll('[data-kiosk-reset]').forEach(b => b.addEventListener('click', reset));
+  let done = false;
+  window.addEventListener('message', e => {
+    if (done || !/calendly\.com$/.test((() => { try { return new URL(e.origin).hostname; } catch (x) { return ''; } })())) return;
+    if (!e.data || e.data.event !== 'calendly.event_scheduled') return;
+    done = true;
+    // Built here: the page builder keeps no class or hook on a plain paragraph.
+    const note = document.createElement('p');
+    note.className = 'lp-kiosk-done is-shown';
+    note.setAttribute('role', 'status');
+    note.textContent = 'Your call is booked. This screen will reset for the next person in a few seconds.';
+    host.parentNode.insertBefore(note, host);
+    setTimeout(reset, 20000);
+  });
+}
 
 // ── Landing page lead forms: confirm in place, push a dataLayer event ──
 function initLandingForms() {
@@ -881,6 +931,7 @@ document.addEventListener('DOMContentLoaded', function() {
   initLandingForms();
   const w270Lead = initLeadTracking();
   initScheduler(w270Lead);
+  initKiosk();
   initVideoLightbox();
   initStoryVideoTracking();
   initMobileMenuToggle();

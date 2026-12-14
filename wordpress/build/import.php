@@ -42,7 +42,7 @@ function w270_page_paths() {
 		'vac-medical-questionnaire-specialist' => '/vac-medical-questionnaire-specialist/',
 		'vac-claim-denied-missing-information' => '/vac-claim-denied-missing-information/',
 		'injury-not-in-service-records-vac-claim' => '/injury-not-in-service-records-vac-claim/',
-		'not-injured-enough-vac-benefits' => '/not-injured-enough-vac-benefits/',
+		'not-injured-enough-vac-benefits' => '/not-injured-enough-vac-benefits/', 'event-booking-4m7x' => '/event-booking-4m7x/',
 	];
 }
 
@@ -51,7 +51,8 @@ function w270_landing_slugs() {
 	return [ 'vac-claim-help', 'vac-benefits-simplified', 'what-to-expect',
 		'vac-decision-review', 'vac-medical-documentation', 'vac-benefits-where-to-start',
 		'vac-medical-questionnaire-specialist', 'vac-claim-denied-missing-information',
-		'injury-not-in-service-records-vac-claim', 'not-injured-enough-vac-benefits' ];
+		'injury-not-in-service-records-vac-claim', 'not-injured-enough-vac-benefits',
+		'event-booking-4m7x' ];
 }
 
 /**
