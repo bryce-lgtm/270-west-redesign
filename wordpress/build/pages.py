@@ -37,6 +37,11 @@ LANDING_PAGES = [
     ('lp-decision.html', 'vac-decision-review'),
     ('lp-medical.html', 'vac-medical-documentation'),
     ('lp-start.html', 'vac-benefits-where-to-start'),
+    # Q2 2026 use cases (Ade's "New use cases for Q2"): one page per situation, lead form only.
+    ('lp-specialist.html', 'vac-medical-questionnaire-specialist'),
+    ('lp-denied.html', 'vac-claim-denied-missing-information'),
+    ('lp-unrecorded-injury.html', 'injury-not-in-service-records-vac-claim'),
+    ('lp-injured-enough.html', 'not-injured-enough-vac-benefits'),
 ]
 
 # Site sections switched off for now. Prototype elements marked data-feature="<name>" are left out of

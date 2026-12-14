@@ -237,3 +237,17 @@
   .lp-book-card { padding: 20px 16px; }
   .lp-booking-split > * { min-width: 0; }
 }
+
+/* Q2 use-case pages (lp-specialist, lp-denied, lp-unrecorded-injury, lp-injured-enough):
+   a checklist beside the "how we help" heading, and the veteran's story beside their card. */
+.lp-usecase-list { border-top: 1px solid var(--rule); }
+.lp-usecase-list li { position: relative; padding: 16px 0 16px 34px; font-size: 17px; line-height: 1.55; color: var(--ink); }
+.lp-usecase-list li::before { content: ""; position: absolute; left: 4px; top: 23px; width: 14px; height: 8px;
+  border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.lp-usecase-note { max-width: 1240px; margin: 40px auto 0; }
+.lp-section-dark .lp-section-head { margin-bottom: 0; }
+.lp-section-dark .lp-section-p:last-child { margin-bottom: 0; }
+.lp-usecase-story { grid-template-columns: 1fr 1fr; align-items: center; }
+.lp-usecase-story .sec-p + .sec-p { margin-top: 16px; }
+.lp-usecase-story .hero-quote { max-width: 480px; justify-self: end; width: 100%; }
+@media (max-width: 1000px) { .lp-usecase-story .hero-quote { justify-self: start; } }
