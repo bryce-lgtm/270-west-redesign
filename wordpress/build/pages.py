@@ -43,7 +43,7 @@ LANDING_PAGES = [
     ('lp-unrecorded-injury.html', 'injury-not-in-service-records-vac-claim'),
     ('lp-injured-enough.html', 'not-injured-enough-vac-benefits'),
     # Private events kiosk (Maverick events team iPads): calendar only, unlisted.
-    ('lp-event-booking.html', 'event-booking-4m7x'),
+    ('lp-event-booking.html', 'event-booking'),
 ]
 
 # Site sections switched off for now. Prototype elements marked data-feature="<name>" are left out of
