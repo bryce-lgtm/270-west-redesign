@@ -250,4 +250,4 @@
 .lp-usecase-story { grid-template-columns: 1fr 1fr; align-items: center; }
 .lp-usecase-story .sec-p + .sec-p { margin-top: 16px; }
 .lp-usecase-story .hero-quote { max-width: 480px; justify-self: end; width: 100%; }
-@media (max-width: 1000px) { .lp-usecase-story .hero-quote { justify-self: start; } }
+@media (max-width: 1000px) { .lp-usecase-story { grid-template-columns: 1fr; } .lp-usecase-story .hero-quote { justify-self: start; } }
