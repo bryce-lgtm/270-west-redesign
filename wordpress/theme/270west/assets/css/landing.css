@@ -238,16 +238,27 @@
   .lp-booking-split > * { min-width: 0; }
 }
 
-/* Q2 use-case pages (lp-specialist, lp-denied, lp-unrecorded-injury, lp-injured-enough):
-   a checklist beside the "how we help" heading, and the veteran's story beside their card. */
-.lp-usecase-list { border-top: 1px solid var(--rule); }
-.lp-usecase-list li { position: relative; padding: 16px 0 16px 34px; font-size: 17px; line-height: 1.55; color: var(--ink); }
-.lp-usecase-list li::before { content: ""; position: absolute; left: 4px; top: 23px; width: 14px; height: 8px;
+/* Q2 use-case pages (lp-specialist, lp-denied, lp-unrecorded-injury, lp-injured-enough).
+   Every section opens with a centred .section-head, like the theme pages; the "how we help"
+   checklist sits under it as two even columns on the same centre line. */
+.lp-usecase-list { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px;
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; border-top: 1px solid var(--rule); }
+.lp-usecase-list li { position: relative; padding: 20px 0 20px 34px; border-bottom: 1px solid var(--rule);
+  font-size: 17px; line-height: 1.55; color: var(--ink); }
+.lp-usecase-list li::before { content: ""; position: absolute; left: 3px; top: 27px; width: 14px; height: 8px;
   border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
-.lp-usecase-note { max-width: 1240px; margin: 40px auto 0; }
-.lp-section-dark .lp-section-head { margin-bottom: 0; }
-.lp-section-dark .lp-section-p:last-child { margin-bottom: 0; }
-.lp-usecase-story { grid-template-columns: 1fr 1fr; align-items: center; }
-.lp-usecase-story .sec-p + .sec-p { margin-top: 16px; }
-.lp-usecase-story .hero-quote { max-width: 480px; justify-self: end; width: 100%; }
-@media (max-width: 1000px) { .lp-usecase-story { grid-template-columns: 1fr; } .lp-usecase-story .hero-quote { justify-self: start; } }
+.lp-usecase-note { max-width: 640px; margin: 40px auto 0; padding: 0; border: 0; background: none;
+  text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); text-wrap: pretty; }
+/* Fees and booking share the pale ground, so they read as one closing block. */
+.lp-usecase-fees { padding-bottom: 40px; }
+.lp-usecase-book { padding-top: 40px; }
+.lp-usecase-support .sec-h2 { color: var(--bg); }
+.lp-usecase-support .sec-p { color: #d6d1c8; }
+@media (max-width: 900px) { .lp-usecase-note { text-align: left; margin-left: 0; } }
+@media (max-width: 760px) {
+  .lp-usecase-list { grid-template-columns: 1fr; }
+  .lp-usecase-note { margin-top: 32px; }
+}
+/* The booking section narrows its phone padding to 16px for the calendar; keep its heading on the
+   same 24px edge as every other section. */
+@media (max-width: 620px) { .lp-usecase-book .section-head { padding: 0 8px; } }
