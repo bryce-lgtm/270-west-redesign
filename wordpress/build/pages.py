@@ -42,6 +42,7 @@ LANDING_PAGES = [
     ('lp-denied.html', 'vac-claim-denied-missing-information'),
     ('lp-unrecorded-injury.html', 'injury-not-in-service-records-vac-claim'),
     ('lp-injured-enough.html', 'not-injured-enough-vac-benefits'),
+    ('lp-support-choices.html', 'vac-benefits-support-choices'),
     # Private events kiosk (Maverick events team iPads): calendar only, unlisted.
     ('lp-event-booking.html', 'event-booking'),
 ]

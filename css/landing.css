@@ -238,7 +238,8 @@
   .lp-booking-split > * { min-width: 0; }
 }
 
-/* Q2 use-case pages (lp-specialist, lp-denied, lp-unrecorded-injury, lp-injured-enough).
+/* Q2 use-case pages (lp-specialist, lp-denied, lp-unrecorded-injury, lp-injured-enough,
+   lp-support-choices).
    Every section opens with a centred .section-head, like the theme pages; the "how we help"
    checklist sits under it as two even columns on the same centre line. */
 .lp-usecase-list { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px;
@@ -254,6 +255,12 @@
 .lp-usecase-book { padding-top: 40px; }
 .lp-usecase-support .sec-h2 { color: var(--bg); }
 .lp-usecase-support .sec-p { color: #d6d1c8; }
+/* The checklist on the dark band (lp-support-choices): short lines, so one centred column. */
+.lp-usecase-list-single { grid-template-columns: 1fr; max-width: 640px; }
+.lp-usecase-support .lp-usecase-list, .lp-usecase-support .lp-usecase-list li { border-color: rgba(255,255,255,.2); }
+.lp-usecase-support .lp-usecase-list li { color: var(--bg); }
+.lp-usecase-support .lp-usecase-list li::before { border-color: var(--blue); }
+.lp-usecase-support .lp-usecase-note { font-size: 17px; color: #d6d1c8; }
 @media (max-width: 900px) { .lp-usecase-note { text-align: left; margin-left: 0; } }
 @media (max-width: 760px) {
   .lp-usecase-list { grid-template-columns: 1fr; }
