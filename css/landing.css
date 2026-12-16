@@ -255,6 +255,8 @@
 .lp-usecase-book { padding-top: 40px; }
 .lp-usecase-support .sec-h2 { color: var(--bg); }
 .lp-usecase-support .sec-p { color: #d6d1c8; }
+/* The three routes are names, not quoted questions as on the theme pages, so they stay upright. */
+.lp-usecase-options .svc-detail-sit-h { font-style: normal; }
 /* The checklist on the dark band (lp-support-choices): short lines, so one centred column. */
 .lp-usecase-list-single { grid-template-columns: 1fr; max-width: 640px; }
 .lp-usecase-support .lp-usecase-list, .lp-usecase-support .lp-usecase-list li { border-color: rgba(255,255,255,.2); }
