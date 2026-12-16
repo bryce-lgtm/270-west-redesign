@@ -38,13 +38,21 @@ function w270_page_paths() {
 		// Testimonial Campaign (Nov 2026): one landing page per ad theme.
 		'vac-decision-review' => '/vac-decision-review/', 'vac-medical-documentation' => '/vac-medical-documentation/',
 		'vac-benefits-where-to-start' => '/vac-benefits-where-to-start/',
+		// Q2 2026 use cases: one landing page per situation.
+		'vac-medical-questionnaire-specialist' => '/vac-medical-questionnaire-specialist/',
+		'vac-claim-denied-missing-information' => '/vac-claim-denied-missing-information/',
+		'injury-not-in-service-records-vac-claim' => '/injury-not-in-service-records-vac-claim/',
+		'not-injured-enough-vac-benefits' => '/not-injured-enough-vac-benefits/', 'vac-benefits-support-choices' => '/vac-benefits-support-choices/', 'event-booking' => '/event-booking/',
 	];
 }
 
 /** Slugs of the advertising landing pages, which the generator marks with "landing": true. */
 function w270_landing_slugs() {
 	return [ 'vac-claim-help', 'vac-benefits-simplified', 'what-to-expect',
-		'vac-decision-review', 'vac-medical-documentation', 'vac-benefits-where-to-start' ];
+		'vac-decision-review', 'vac-medical-documentation', 'vac-benefits-where-to-start',
+		'vac-medical-questionnaire-specialist', 'vac-claim-denied-missing-information',
+		'injury-not-in-service-records-vac-claim', 'not-injured-enough-vac-benefits', 'vac-benefits-support-choices',
+		'event-booking' ];
 }
 
 /**

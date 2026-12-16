@@ -237,3 +237,48 @@
   .lp-book-card { padding: 20px 16px; }
   .lp-booking-split > * { min-width: 0; }
 }
+
+/* Q2 use-case pages (lp-specialist, lp-denied, lp-unrecorded-injury, lp-injured-enough,
+   lp-support-choices).
+   Every section opens with a centred .section-head, like the theme pages; the "how we help"
+   checklist sits under it as two even columns on the same centre line. */
+.lp-usecase-list { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px;
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; border-top: 1px solid var(--rule); }
+.lp-usecase-list li { position: relative; padding: 20px 0 20px 34px; border-bottom: 1px solid var(--rule);
+  font-size: 17px; line-height: 1.55; color: var(--ink); }
+.lp-usecase-list li::before { content: ""; position: absolute; left: 3px; top: 27px; width: 14px; height: 8px;
+  border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.lp-usecase-note { max-width: 640px; margin: 40px auto 0; padding: 0; border: 0; background: none;
+  text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); text-wrap: pretty; }
+/* Fees and booking share the pale ground, so they read as one closing block. */
+.lp-usecase-fees { padding-bottom: 40px; }
+.lp-usecase-book { padding-top: 40px; }
+.lp-usecase-support .sec-h2 { color: var(--bg); }
+.lp-usecase-support .sec-p { color: #d6d1c8; }
+/* The three routes are names, not quoted questions as on the theme pages, so they stay upright. */
+.lp-usecase-options .svc-detail-sit-h { font-style: normal; }
+/* The checklist on the dark band (lp-support-choices): short lines, so one centred column. */
+.lp-usecase-list-single { grid-template-columns: 1fr; max-width: 640px; }
+.lp-usecase-support .lp-usecase-list, .lp-usecase-support .lp-usecase-list li { border-color: rgba(255,255,255,.2); }
+.lp-usecase-support .lp-usecase-list li { color: var(--bg); }
+.lp-usecase-support .lp-usecase-list li::before { border-color: var(--blue); }
+.lp-usecase-support .lp-usecase-note { font-size: 17px; color: #d6d1c8; }
+@media (max-width: 900px) { .lp-usecase-note { text-align: left; margin-left: 0; } }
+@media (max-width: 760px) {
+  .lp-usecase-list { grid-template-columns: 1fr; }
+  .lp-usecase-note { margin-top: 32px; }
+}
+/* The booking section narrows its phone padding to 16px for the calendar; keep its heading on the
+   same 24px edge as every other section. */
+@media (max-width: 620px) { .lp-usecase-book .section-head { padding: 0 8px; } }
+
+/* Events kiosk (lp-event-booking.html): the calendar fills the iPad screen; nothing links away. */
+.lp-kiosk-header .lp-logo { pointer-events: none; }
+.lp-kiosk-reset { padding: 10px 18px; font-size: 13px; color: var(--bg); border-color: rgba(255,255,255,.5); background: none; cursor: pointer; }
+.lp-kiosk { padding-top: 40px; padding-bottom: 24px; }
+.lp-kiosk .section-head { margin-bottom: 24px; }
+.lp-kiosk #consult-scheduler { max-width: 1000px; margin: 0 auto; }
+.lp-kiosk .calendly-inline-widget { height: max(620px, calc(100dvh - 330px)) !important; }
+.lp-kiosk-done { display: none; max-width: 640px; margin: 0 auto 20px; text-align: center; font-size: 17px; color: var(--ink); }
+.lp-kiosk-done.is-shown { display: block; }
+.lp-kiosk-footer { padding-top: 20px; padding-bottom: 20px; }
