@@ -1,0 +1,138 @@
+[Title] 270 West Book a consult English Page Copy
+[Heading1] Book a free 30-minute conversation
+One-on-one with a 270 West team member.
+We will talk through your situation, explain the VAC programs or routes that may be relevant and answer your questions. The conversation is free. If you later decide you would like paid support, we will explain the service and fee before you choose how to proceed.
+Option 1
+[Heading2] Request a time
+Choose a time that suits you. A 270 West team member will confirm it with you, or suggest another time if needed.
+Option 2
+[Heading2] Ask us to call you
+Leave your details and a 270 West team member will call you back, usually within one business day.
+X/Twitter
+This field is for validation purposes and should be left unchanged.
+Name (Required)
+First
+Last
+Email (Required)
+Phone
+(999) 999-9999
+Province of Residence (Required)
+Select… Alberta British Columbia Manitoba New Brunswick Newfoundland and Labrador Northwest Territories Nova Scotia Nunavut Ontario Prince Edward Island Quebec Saskatchewan Yukon
+Age Range (Required)
+Select… 18-35 36-50 51-65 65+
+Other details you would like us to know (optional)
+How would you like to be contacted? (Required)
+Phone Call Text/SMS Email
+Consent (Required)
+I agree to be contacted by a member of the 270 West Consulting team.
+Submit
+Confidential. We reply within one business day.
+Need urgent support? 270 West is not an emergency or crisis service. If you need immediate assistance, call 911. For free, confidential mental health support, the VAC Assistance Service is available 24/7 at 1-800-268-7708 .
+What to expect
+[Heading2] A real conversation, not a sales call.
+You will speak with a 270 West team member who understands the VAC process and the people it serves. Bring whatever is on your mind: a denied claim, a new diagnosis, a claim already in progress or a family member’s situation. We will listen first.
+Or reach us directly
+[Heading2] Phone, email or mail
+[Heading3] Phone
+1-833-270-9378
+Toll-free across Canada
+[Heading3] Email
+appointments@270westconsulting.ca
+Reply within 1 business day
+[Heading3] Mailing address
+P.O. Box 31835
+Dartmouth, NS B3B 1X2
+[Heading1] ------------VERSION FRANÇAISE -----------FRENCH VERSION----------
+Mots-clés fournis: (aucun) 
+Mot-clé FR suggéré : appel gratuit 
+Méta-données
+Version originale anglaise:
+Méta-titre: Book a Free Call | 270 West Consulting
+Méta-description: Book a free 30-minute conversation with a 270 West team member. One-on-one, free and no obligation.
+Version française:
+(HL) Méta-titre: Réservez un appel gratuit | 270 West Consulting
+(HL) Méta-description: Réservez un appel gratuit de 30 minutes avec un membre de l'équipe de 270 West Consulting. Une conversation individuelle, sans frais et sans engagement.
+----------
+[Heading1] (HL) Réservez un appel gratuit de 30 minutes
+Un échange individuel avec un membre de l'équipe de 270 West.
+Nous discuterons de votre situation, vous expliquerons les programmes ou les démarches d'ACC qui pourraient vous concerner et répondrons à vos questions. Cet échange est gratuit. Si vous envisagez par la suite de retenir nos services d’accompagnement payants, nous vous expliquerons les services offerts et les honoraires applicables avant que vous preniez votre décision.
+Option 1
+[Heading2] Choisissez un créneau horaire
+Choisissez un moment qui vous convient. Un membre de l'équipe de 270 West vous le confirmera ou vous proposera un autre horaire au besoin.
+[Heading3] Sélectionnez la date et l’heure
+Novembre
+Décembre
+Janvier
+Février
+Mars
+Avril
+Mai
+Juin
+Juillet
+Août
+Septembre
+Octobre
+Dim
+Lun
+Mar
+Mer
+Jeu
+Ven
+Sam
+Aucune disponibilité en [mois]
+Voir le mois suivant
+Fuseau horaire
+Option 2 
+[Heading2] Demandez à être rappelé 
+Laissez-nous vos coordonnées et un membre de l’équipe de 270 West vous rappellera, généralement dans un délai d’un jour ouvrable. 
+Nom (Obligatoire) 
+Prénom 
+Nom de famille 
+Courriel (Obligatoire) 
+Téléphone 
+(999) 999-9999 
+Province de résidence (Obligatoire) 
+Sélectionner…
+Alberta 
+Colombie-Britannique 
+Manitoba 
+Nouveau-Brunswick
+Terre-Neuve-et-Labrador
+Territoires du Nord-Ouest
+Nouvelle-Écosse
+Nunavut 
+Ontario 
+Île-du-Prince-Édouard
+Québec 
+Saskatchewan 
+Yukon 
+Tranche d’âge (Obligatoire) 
+Sélectionner… 
+18-35 
+36-50 
+51-65 
+65+ 
+[Heading1] Autres détails que vous souhaiteriez nous communiquer (facultatif) 
+[Heading1] Comment souhaitez-vous que nous communiquions avec vous? (Obligatoire) 
+[Heading1] Appel téléphonique
+[Heading1] Message texte (SMS) 
+[Heading1] Courriel 
+[Heading1] Consentement (Obligatoire) 
+[Heading1] J’accepte qu’un membre de l’équipe de 270 West Consulting communique avec moi. 
+[Heading1] Soumettre
+[Heading1] Confidentiel. Nous répondons dans un délai d’un jour ouvrable.
+[Heading1] Besoin d’aide urgente? 270 West n’est pas un service d’urgence ou de crise. Si vous avez besoin d’aide immédiate, composez le 911. Pour obtenir du soutien psychologique gratuit et confidentiel, le service d’aide d’ACC est accessible 24 heures sur 24, 7 jours sur 7, au 1-800-268-7708. 
+[Heading1] À quoi s’attendre
+[Heading2] Une discussion sincère, pas un argumentaire de vente. 
+[Heading1] Vous parlerez à un membre de l’équipe de 270 West qui connaît bien le processus d’ACC et les personnes pour qui il est conçu. C’est le moment d’aborder toutes vos préoccupations : une demande refusée, un nouveau diagnostic, une demande en cours ou la situation d’un membre de votre famille. Nous prendrons d’abord le temps de vous écouter. 
+Ou communiquez avec nous directement 
+Téléphone, courriel ou courrier 
+Téléphone 
+1-833-270-9378
+Numéro sans frais partout au Canada
+Courriel
+appointments@270westconsulting.ca
+Réponse dans un délai d’un jour ouvrable 
+Adresse postale
+Boîte postale 31835
+Dartmouth, NS, B3B 1X2

@@ -1,0 +1,12 @@
+{"dict":[
+{"id":"111","expect":"Read Todd's story →","translated":"Visionner le témoignage de Todd →"},
+{"id":"464","expect":"Read Michael's story →","translated":"Visionner le témoignage de Michael →"},
+{"id":"473","expect":"Read Leanne's story →","translated":"Visionner le témoignage de Leanne →"},
+{"id":"769","expect":"Read Michael's story →","translated":"Visionner le témoignage de Michael →"},
+{"id":"771","expect":"Read Todd's story →","translated":"Visionner le témoignage de Todd →"},
+{"id":"775","expect":"Read Leanne's story →","translated":"Visionner le témoignage de Leanne →"},
+{"id":"768","expect":"Story 02 · 4 min read","translated":"Témoignage 02 · Vidéo · 1 min"},
+{"id":"770","expect":"Story 03 · 4 min read","translated":"Témoignage 03 · Vidéo · 1 min"},
+{"id":"774","expect":"Story 05 · 4 min read","translated":"Témoignage 05 · Vidéo · 1 min"},
+{"id":"776","expect":"Story 06 · 5 min read","translated":"Témoignage 06 · Vidéo · 1 min"}
+],"gettext":[]}

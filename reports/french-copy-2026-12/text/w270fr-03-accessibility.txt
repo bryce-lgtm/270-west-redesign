@@ -1,0 +1,45 @@
+[Title] 270 West Accessibility English Page Copy
+[Heading1] Our accessibility statement
+Built for everyone.
+We’re committed to making this site usable for veterans and family members of all abilities. Here’s our current accessibility status and how to reach us if you encounter a barrier.
+On this page
+Our commitment Current status Known limitations Need help or found a barrier?
+Effective: April 2026
+[Heading2] Our commitment
+We’re committed to providing a website that is accessible to the widest possible audience, in line with WCAG 2.1 AA where feasible.
+[Heading2] Current status
+We continually review and improve the site’s accessibility. Recent improvements include keyboard navigation, alt text on key images, and high-contrast typography.
+[Heading2] Known limitations
+We’re aware of areas that need work, including some PDF resources without full screen-reader markup. We’re addressing these as we update content.
+[Heading2] Need help or found a barrier?
+If you encounter an accessibility barrier or need information in an alternative format, please email info@270westconsulting.ca . We aim to respond within two business days.
+This page is a working draft. Final language should be reviewed by counsel before publishing.
+[Heading1] ------------VERSION FRANÇAISE -----------FRENCH VERSION----------
+Mots-clés fournis: (aucun)
+Mot-clés FR suggérés : déclaration d'accessibilité
+Méta-données
+Version originale anglaise:
+Méta-titre: Accessibility Statement | 270 West Consulting
+Méta-description: (manquant)
+Version française:
+Méta-titre: Déclaration d'accessibilité | 270 West Consulting
+Méta-description: Découvrez les engagements de 270 West Consulting en matière d'accessibilité de son site Web, les améliorations apportées et les moyens de signaler un obstacle.
+----------
+[Heading1] Notre déclaration d'accessibilité
+Un site conçu pour tous.
+Nous nous engageons à rendre ce site accessible aux vétérans et à leurs familles, quelles que soient leurs capacités. Voici où nous en sommes en matière d’accessibilité et comment nous joindre si vous rencontrez un obstacle.
+Sur cette page
+Notre engagement
+État actuel
+Limitations connues
+Vous avez besoin d'aide ou repéré un obstacle?
+Entrée en vigueur : avril 2026
+[Heading2] Notre engagement
+Nous nous engageons à fournir un site Web accessible au plus grand nombre, conformément aux Règles pour l’accessibilité des contenus Web (WCAG) 2.1, niveau AA, dans la mesure du possible.
+[Heading2] État actuel
+Nous évaluons et améliorons continuellement l'accessibilité du site. Parmi les améliorations récentes, citons la navigation au clavier, l’ajout de textes alternatifs aux images importantes et une typographie à contraste élevé.
+[Heading2] Limitations connues
+Nous savons que certains aspects doivent encore être améliorés, notamment certaines ressources PDF dont le balisage pour lecteur d'écran est incomplet. Nous y remédions au fur et à mesure de la mise à jour du contenu.
+[Heading2] Vous avez besoin d’aide ou repéré un obstacle?
+Si vous rencontrez un problème d'accessibilité ou si vous avez besoin d'informations dans un autre format, veuillez nous écrire à info@270westconsulting.ca. Nous nous efforçons de répondre dans un délai de deux jours ouvrables.
+Cette page est une ébauche. Le texte final devra être soumis à une révision juridique avant publication.
