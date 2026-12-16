@@ -72,6 +72,36 @@ function w270_creatio_comms_methods() {
 		'email' => 'ba639459-c066-4616-836f-26491728e957', // Email
 	];
 }
+/**
+ * "Province of residence" (feed key UsrColumn114id) is a lookup. The forms' choices were seeded with two
+ * mistyped Ids, so Creatio left the province blank on those leads (client's lookup list, 2026-12-16).
+ * They are corrected on the way out rather than in the forms: Gravity Forms rejects a select value that
+ * is not among its choices, so changing the choices would fail visitors still on a cached page.
+ */
+function w270_creatio_province_fixes() {
+	return [
+		'73acb466-1d2b-4505-8bf6-08232904f8b'  => '73acb4b6-1d2b-4505-8bf6-082329048fbb', // Alberta
+		'aeddc4e2-eb69-438d-8544-110fb2e868b8' => 'aeddc4a2-eb69-438d-8544-110fb2e868b8', // Saskatchewan
+	];
+}
+/** Creatio's province Id for a province name ("Newfoundland & Labrador", "Québec"…), or '' if it has none. */
+function w270_creatio_province_id( $name ) {
+	$n   = strtolower( remove_accents( trim( (string) $name ) ) );
+	$ids = [
+		'alberta'              => '73acb4b6-1d2b-4505-8bf6-082329048fbb',
+		'british columbia'     => '7937281c-10ef-4937-b808-62e0fbc6267c',
+		'manitoba'             => '83d3b453-98ee-43d3-83fc-b98863ecb86e',
+		'new brunswick'        => '53a07ff5-d271-4e56-ac80-3c33f625819c',
+		'newfoundland'         => '23731958-8e78-4189-afc4-c0e8f2c3bd8a',
+		'nova scotia'          => 'ed9de2c0-f797-456a-a60b-d623c88835a8',
+		'ontario'              => 'ec45f653-0630-4ed5-a504-7a387371185a',
+		'prince edward island' => '23c3807b-aa37-44f0-84ff-904eae1c4cdb',
+		'quebec'               => '995b8afd-55b0-4026-b07c-e18aca3eb6d8',
+		'saskatchewan'         => 'aeddc4a2-eb69-438d-8544-110fb2e868b8',
+	];
+	foreach ( $ids as $key => $id ) { if ( str_starts_with( $n, $key ) ) { return $id; } }
+	return '';
+}
 /** The label of the preferred-method choice the entry holds (the select stores Creatio Ids). */
 function w270_creatio_entry_method_label( $entry, $form ) {
 	foreach ( (array) $form['fields'] as $field ) {
@@ -157,6 +187,21 @@ add_filter( 'gform_webhooks_request_data', function ( $data, $feed, $entry, $for
 
 	foreach ( (array) W270_CREATIO_UTM_COLUMNS as $param => $column ) {
 		if ( $column && isset( $utm[ $param ] ) && '' !== $utm[ $param ] ) { $data[ $column ] = $utm[ $param ]; }
+	}
+
+	$province = $data['UsrColumn114id'] ?? '';
+	if ( is_string( $province ) && isset( w270_creatio_province_fixes()[ $province ] ) ) { $data['UsrColumn114id'] = w270_creatio_province_fixes()[ $province ]; }
+
+	// In-person event bookings (Calendly "bn-meeting", inc/calendly.php): the same columns the events
+	// team's own webhook fills. Absent on every other entry.
+	$entry_id = (int) rgar( $entry, 'id' );
+	if ( $entry_id ) {
+		$event    = (string) gform_get_meta( $entry_id, 'w270_event_name' );
+		$rep      = (string) gform_get_meta( $entry_id, 'w270_rep_name' );
+		$event_pr = w270_creatio_province_id( gform_get_meta( $entry_id, 'w270_event_province' ) );
+		if ( '' !== $event )    { $data['UsrEvents'] = $event; }
+		if ( '' !== $rep )      { $data['UsrRepName'] = $rep; }
+		if ( '' !== $event_pr ) { $data['UsrColumn114Id'] = $event_pr; }
 	}
 
 	// Preferred method: translate the chosen label onto the lead's own lookup.
