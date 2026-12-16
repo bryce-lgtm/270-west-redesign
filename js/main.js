@@ -697,6 +697,42 @@ function fillGravityFormFields(data) {
   if (window.jQuery) window.jQuery(document).on('gform_post_render', fill);
 }
 
+// ── Google Ads conversion for a Calendly booking ──
+// The embedded widget posts "calendly.event_scheduled" to this page once a time is booked.
+// The page's Google tag (Site Kit) only configures GA4, so configure the Ads destination before
+// sending the conversion; without that gtag drops an event sent to an unconfigured destination.
+const ADS_ID = 'AW-11353052442';
+const ADS_CALENDLY_BOOKING = ADS_ID + '/cUFYCLfsgMMdEJqqx6Uq';
+function adsGtag() {
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag !== 'function') window.gtag = function () { window.dataLayer.push(arguments); };
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID;
+    document.head.appendChild(s);
+    window.gtag('js', new Date());
+  }
+  if (!adsGtag.configured) { window.gtag('config', ADS_ID, { send_page_view: false }); adsGtag.configured = true; }
+  return window.gtag;
+}
+function initCalendlyConversion() {
+  if (initCalendlyConversion.done) return;
+  initCalendlyConversion.done = true;
+  const sent = new Set();
+  window.addEventListener('message', e => {
+    if (!/^https:\/\/([a-z0-9-]+\.)?calendly\.com$/.test(e.origin)) return;
+    if (!e.data || e.data.event !== 'calendly.event_scheduled') return;
+    const invitee = (e.data.payload && e.data.payload.invitee && e.data.payload.invitee.uri) || '';
+    const id = invitee.split('/').pop();
+    if (sent.has(id || '-')) return;
+    sent.add(id || '-');
+    const params = { send_to: ADS_CALENDLY_BOOKING };
+    if (id) params.transaction_id = id; // lets Google Ads de-duplicate a repeated booking event
+    adsGtag()('event', 'conversion', params);
+    track('calendly_booking', { scheduler: 'calendly' });
+  });
+}
+
 // ── Scheduler embed (Calendly today, our own booking plugin later) ──
 function initScheduler(lead) {
   const host = document.getElementById('consult-scheduler');
@@ -734,6 +770,7 @@ function initScheduler(lead) {
     };
     js.onerror = fallback;
     setTimeout(fallback, 8000);
+    initCalendlyConversion();
     // On a first visit straight to this page the GA tag may not have set its cookies yet: give it up
     // to 1.5s so the booking carries the visitor's GA IDs, then load the widget either way.
     let waited = 0;
