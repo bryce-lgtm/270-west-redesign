@@ -98,7 +98,17 @@ function w270_calendly_receive( WP_REST_Request $req ) {
 	$ga_ids    = w270_calendly_ga_ids( $payload );
 	$ga_filter = fn() => $ga_ids;
 	add_filter( 'lg_ga4_ids', $ga_filter );
+	// The events team's answers (kiosk event type only) are kept on the entry: the Creatio feed may run
+	// later in the background, so it reads them from there (inc/creatio.php). gform_entry_created fires
+	// before any feed does.
+	$event_meta = w270_calendly_event_answers( $payload );
+	$save_meta  = function ( $entry ) use ( $event_meta, $form_id ) {
+		if ( (int) rgar( $entry, 'form_id' ) !== (int) $form_id ) { return; }
+		foreach ( $event_meta as $k => $v ) { gform_update_meta( $entry['id'], 'w270_' . $k, $v, $form_id ); }
+	};
+	add_action( 'gform_entry_created', $save_meta );
 	$result = GFAPI::submit_form( $form_id, $values );
+	remove_action( 'gform_entry_created', $save_meta );
 	remove_filter( 'lg_ga4_ids', $ga_filter );
 	if ( is_wp_error( $result ) || empty( $result['is_valid'] ) ) {
 		w270_calendly_log( 'invitee.created', 'failed: form submission error' );
@@ -120,6 +130,21 @@ function w270_calendly_ga_ids( array $p ) {
 		return [ 'client_id' => null, 'session_id' => null ];
 	}
 	return [ 'client_id' => $m[1], 'session_id' => $m[2] ?? null ];
+}
+
+/**
+ * The in-person event questions on Calendly's "bn-meeting" event type: "Event Name", "Rep Name" and
+ * "Location" (a province). Returns only the ones that were answered; other event types have none.
+ */
+function w270_calendly_event_answers( array $p ) {
+	$keys = [ 'event name' => 'event_name', 'rep name' => 'rep_name', 'location' => 'event_province', 'province' => 'event_province' ];
+	$out  = [];
+	foreach ( (array) ( $p['questions_and_answers'] ?? [] ) as $qa ) {
+		$q = strtolower( trim( (string) ( $qa['question'] ?? '' ), " \t\n:?.*" ) );
+		$a = mb_substr( sanitize_text_field( (string) ( $qa['answer'] ?? '' ) ), 0, 200 );
+		if ( isset( $keys[ $q ] ) && '' !== $a ) { $out[ $keys[ $q ] ] = $a; }
+	}
+	return $out;
 }
 
 /** Map a Calendly invitee payload onto the "Calendly Booking" form's inputs. */
