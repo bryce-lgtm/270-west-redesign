@@ -373,7 +373,8 @@ function w270_import_forms( array $refresh = [] ) {
 		// thank-you redirects) are written as placeholders so one definition serves every host.
 		$form  = json_decode( strtr( wp_json_encode( $form ), [
 			'__W270_HOME__'  => untrailingslashit( home_url() ),
-			'__W270_THEME__' => untrailingslashit( get_stylesheet_directory_uri() ),
+			// WP-CLI runs without HTTPS, so the theme URL takes the home URL's scheme.
+			'__W270_THEME__' => untrailingslashit( set_url_scheme( get_stylesheet_directory_uri(), wp_parse_url( home_url(), PHP_URL_SCHEME ) ) ),
 		] ), true );
 		$title = $form['title'];
 		if ( isset( $by_title[ $title ] ) ) {
