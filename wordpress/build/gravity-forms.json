@@ -7293,7 +7293,7 @@
        "isHidden": true
       }
      ],
-     "checkboxLabel": "I agree that 270 West may email me the guide and contact me about it.",
+     "checkboxLabel": "I agree that 270 West may email me the guide and contact me about it. See our <a href=\"__W270_HOME__/privacy/\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.",
      "descriptionPlaceholder": "Enter consent agreement text here.  The Consent Field will store this agreement text with the form entry in order to track what the user has consented to.",
      "choices": [
       {
@@ -7839,7 +7839,7 @@
        "isHidden": true
       }
      ],
-     "checkboxLabel": "I agree that 270 West may email me the worksheet and contact me about it.",
+     "checkboxLabel": "I agree that 270 West may email me the worksheet and contact me about it. See our <a href=\"__W270_HOME__/privacy/\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.",
      "descriptionPlaceholder": "Enter consent agreement text here.  The Consent Field will store this agreement text with the form entry in order to track what the user has consented to.",
      "choices": [
       {
