@@ -45,6 +45,12 @@ LANDING_PAGES = [
     ('lp-support-choices.html', 'vac-benefits-support-choices'),
     # Private events kiosk (Maverick events team iPads): calendar only, unlisted.
     ('lp-event-booking.html', 'event-booking'),
+    # Lead magnets (Ade's "Two lead magnets build plan", Dec 2026): email sign-up for a fillable PDF,
+    # plus the thank-you page each form's confirmation redirects to.
+    ('lp-medical-guide.html', 'vac-medical-paperwork-guide'),
+    ('lp-medical-guide-sent.html', 'vac-medical-paperwork-guide-sent'),
+    ('lp-statement-worksheet.html', 'vac-applicant-statement-worksheet'),
+    ('lp-statement-worksheet-sent.html', 'vac-applicant-statement-worksheet-sent'),
 ]
 
 # Site sections switched off for now. Prototype elements marked data-feature="<name>" are left out of

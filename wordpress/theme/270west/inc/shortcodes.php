@@ -370,3 +370,54 @@ add_shortcode( 'w270_language_links', function () {
 	}
 	return '<div class="footer-col-items" data-no-translation>' . $out . '</div>';
 } );
+
+/**
+ * Lead magnet sign-up band, reusable on any page: [w270_lead_magnet guide="medical"] or
+ * [w270_lead_magnet guide="statement"]. Meant as a secondary offer on low-converting pages, never
+ * the page's main call to action, and never on the guide's own landing page (that page already
+ * holds the same form, and one Gravity Form twice on a page breaks). Renders nothing until the
+ * guide's form has been imported.
+ */
+function w270_lead_magnets() {
+	return [
+		'medical'   => [
+			'form'  => 'magnet_medical',
+			'title' => 'Medical paperwork preparation guide',
+			'text'  => 'Our free fillable guide helps you record what Veterans Affairs Canada (VAC) asked for, prepare questions for a clinic and track the follow-up.',
+			'cover' => 'guide-cover-medical-paperwork-preparation-guide.jpg',
+			'page'  => 'vac-medical-paperwork-guide',
+		],
+		'statement' => [
+			'form'  => 'magnet_statement',
+			'title' => 'Applicant statement preparation worksheet',
+			'text'  => 'Our free fillable worksheet gives you one place to note what you remember about your service, symptoms and care, and what you still want to check before you write your VAC applicant statement.',
+			'cover' => 'guide-cover-applicant-statement-preparation-worksheet.jpg',
+			'page'  => 'vac-applicant-statement-worksheet',
+		],
+	];
+}
+
+add_shortcode( 'w270_lead_magnet', function ( $atts ) {
+	$a   = shortcode_atts( [ 'guide' => 'medical' ], (array) $atts );
+	$all = w270_lead_magnets();
+	if ( empty( $all[ $a['guide'] ] ) || ! function_exists( 'gravity_form' ) ) { return ''; }
+	$g   = $all[ $a['guide'] ];
+	$ids = get_option( 'w270_form_ids', [] );
+	if ( empty( $ids[ $g['form'] ] ) ) {
+		error_log( "w270: lead magnet block for '{$a['guide']}' before its form was imported" );
+		return '';
+	}
+	// The band's styles live in landing.css, which only landing pages load by default.
+	$css = get_stylesheet_directory() . '/assets/css/landing.css';
+	wp_enqueue_style( 'w270-landing', W270_ASSETS . '/css/landing.css', [ 'w270-styles' ], file_exists( $css ) ? filemtime( $css ) : null );
+	$page = get_page_by_path( $g['page'] );
+	$more = $page ? '<a class="lp-magnet-band-link" href="' . esc_url( get_permalink( $page ) ) . '">See what is inside →</a>' : '';
+	$form = gravity_form( (int) $ids[ $g['form'] ], false, false, false, null, true, 0, false );
+	return '<section class="lp-magnet-band" id="guide-' . esc_attr( $a['guide'] ) . '"><div class="lp-magnet-band-inner">'
+		. '<img class="lp-magnet-band-cover" src="' . esc_url( W270_ASSETS . '/img/' . $g['cover'] ) . '" alt="" loading="lazy" decoding="async" width="300" height="388"/>'
+		. '<div class="lp-magnet-band-copy"><p class="lp-magnet-band-kicker">Free fillable PDF</p>'
+		. '<h2 class="lp-magnet-band-h">' . esc_html( $g['title'] ) . '</h2>'
+		. '<p class="lp-magnet-band-p">' . esc_html( $g['text'] ) . '</p>' . $more . '</div>'
+		. '<div class="lp-magnet-band-form w270-gf">' . $form . '</div>'
+		. '</div></section>';
+} );

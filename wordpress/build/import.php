@@ -43,6 +43,9 @@ function w270_page_paths() {
 		'vac-claim-denied-missing-information' => '/vac-claim-denied-missing-information/',
 		'injury-not-in-service-records-vac-claim' => '/injury-not-in-service-records-vac-claim/',
 		'not-injured-enough-vac-benefits' => '/not-injured-enough-vac-benefits/', 'vac-benefits-support-choices' => '/vac-benefits-support-choices/', 'event-booking' => '/event-booking/',
+		// Lead magnets (Dec 2026): a sign-up page and a thank-you page per guide.
+		'vac-medical-paperwork-guide' => '/vac-medical-paperwork-guide/', 'vac-medical-paperwork-guide-sent' => '/vac-medical-paperwork-guide-sent/',
+		'vac-applicant-statement-worksheet' => '/vac-applicant-statement-worksheet/', 'vac-applicant-statement-worksheet-sent' => '/vac-applicant-statement-worksheet-sent/',
 	];
 }
 
@@ -52,7 +55,8 @@ function w270_landing_slugs() {
 		'vac-decision-review', 'vac-medical-documentation', 'vac-benefits-where-to-start',
 		'vac-medical-questionnaire-specialist', 'vac-claim-denied-missing-information',
 		'injury-not-in-service-records-vac-claim', 'not-injured-enough-vac-benefits', 'vac-benefits-support-choices',
-		'event-booking' ];
+		'event-booking',
+		'vac-medical-paperwork-guide', 'vac-medical-paperwork-guide-sent', 'vac-applicant-statement-worksheet', 'vac-applicant-statement-worksheet-sent' ];
 }
 
 /**
@@ -365,6 +369,13 @@ function w270_import_forms( array $refresh = [] ) {
 	foreach ( GFAPI::get_forms( null ) as $f ) { $by_title[ $f['title'] ] = (int) $f['id']; }
 	$ids = [];
 	foreach ( $export['forms'] as $key => $form ) {
+		// Site addresses in notifications and confirmations (the lead magnets' PDF links and
+		// thank-you redirects) are written as placeholders so one definition serves every host.
+		$form  = json_decode( strtr( wp_json_encode( $form ), [
+			'__W270_HOME__'  => untrailingslashit( home_url() ),
+			// WP-CLI runs without HTTPS, so the theme URL takes the home URL's scheme.
+			'__W270_THEME__' => untrailingslashit( set_url_scheme( get_stylesheet_directory_uri(), wp_parse_url( home_url(), PHP_URL_SCHEME ) ) ),
+		] ), true );
 		$title = $form['title'];
 		if ( isset( $by_title[ $title ] ) ) {
 			$ids[ $key ] = $by_title[ $title ];
